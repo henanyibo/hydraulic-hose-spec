@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Hydraulic Hose Specification Dataset: EN 853, EN 856, EN 857, EN 854 and SAE J517 100R (181 rows)"
+authors:
+  - name: "Henan Yibo Technology Co., Ltd."
+    website: "https://dohose.com/lp-hydraulic-hose-manufacturer/"
+version: "v1"
+date-released: 2026-11-06
+license: CC-BY-4.0
+doi: 10.5281/zenodo.23992616
+url: "https://dohose.com/lp-hose-spec-table/"
+repository-code: "https://github.com/henanyibo/hydraulic-hose-spec"
+abstract: "Factory-measured hydraulic rubber hose specification data, 181 rows by 20 columns, transcribed from the 2025 Yibo hydraulic hose catalogue."
+keywords:
+  - hydraulic hose
+  - SAE J517
+  - EN 853
+  - EN 856
+  - working pressure
+  - burst pressure
+  - engineering dataset

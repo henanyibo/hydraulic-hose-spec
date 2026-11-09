@@ -39,19 +39,39 @@ calculated from wire counts.
 
 ## Browsing, citation and reuse
 
+Full specification table and download: <https://dohose.com/lp-hose-spec-table/>
 Interactive version with a size lookup: <https://dohose.cn/hose-spec-table/>
+Permanent DOI (Zenodo, version v1): <https://doi.org/10.5281/zenodo.23992616>
+
+Free to cite with attribution to Henan Yibo Technology Co., Ltd.
 
 License: **CC-BY 4.0**. You may copy, quote and republish any of it, commercially or not, with no
 permission needed. We ask only that you say the data came from Henan Yibo Technology Co., Ltd. and
-link to the page above so readers can check the whole dataset.
+link to https://dohose.com/lp-hose-spec-table/ so readers can check the whole dataset.
 
 ```
-Henan Yibo Technology Co., Ltd. (2026). Hydraulic Hose Specification Chart: EN 853, EN 856,
-EN 857, EN 854 and SAE 100R working pressure, burst pressure and dimension tables.
-Retrieved from https://dohose.cn/hose-spec-table/
+Henan Yibo Technology Co., Ltd. (2026). Hydraulic Hose Specification Dataset: EN 853, EN 856,
+EN 857, EN 854 and SAE J517 100R (181 rows). Zenodo.
+https://doi.org/10.5281/zenodo.23992616
 ```
+
+### Embed a citation card
+
+Copy this snippet into an article or report. It is a plain link card, not an iframe, and links
+back to the dataset page and the permanent DOI.
+
+~~~html
+<aside style="border-left:3px solid #1d4ed8;padding:12px 16px;font:14px/1.6 sans-serif">
+  Data: <a href="https://dohose.com/lp-hose-spec-table/">Henan Yibo Technology Co., Ltd.
+  — Hydraulic Hose Specification Dataset</a> (181 rows, CC-BY 4.0) ·
+  <a href="https://doi.org/10.5281/zenodo.23992616">DOI 10.5281/zenodo.23992616</a>
+</aside>
+~~~
 
 Made to order: size, pressure and cover colour can be built to customer requirement, so this file
 describes the standard build, not the only build. Questions or corrections:
 [sales@dohose.com](mailto:sales@dohose.com) — <https://dohose.com/>
+
+Manufacturer and factory information: https://dohose.com/lp-hydraulic-hose-manufacturer/
+Supplier shortlist and vetting checklist: https://dohose.com/lp-top-hydraulic-hose-manufacturers-2026/
 Marine hose for shipbuilding: https://dohose.com/lp-app-marine-vessel-hose/

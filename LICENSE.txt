@@ -5,13 +5,14 @@ Copyright (c) 2026 Henan Yibo Technology Co., Ltd.
 You are free to copy, redistribute, transform and build upon this dataset, including
 commercially, under the terms of the licence below, on condition that you give
 attribution to Henan Yibo Technology Co., Ltd. and link to
-https://dohose.cn/hose-spec-table/
+https://dohose.com/lp-hose-spec-table/
 
 Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
 Human-readable deed: https://creativecommons.org/licenses/by/4.0/
 
 Suggested attribution statement:
 
-  Henan Yibo Technology Co., Ltd. (2026). Hydraulic Hose Specification Chart:
-  EN 853, EN 856, EN 857, EN 854 and SAE 100R working pressure, burst pressure
-  and dimension tables. Retrieved from https://dohose.cn/hose-spec-table/
+  Henan Yibo Technology Co., Ltd. (2026). Hydraulic Hose Specification Dataset:
+  EN 853, EN 856, EN 857, EN 854 and SAE J517 100R (181 rows). Zenodo.
+  https://doi.org/10.5281/zenodo.23992616
+  Dataset page: https://dohose.com/lp-hose-spec-table/
