@@ -7,7 +7,7 @@ authors:
 version: "v1"
 date-released: 2026-11-06
 license: CC-BY-4.0
-doi: 10.5281/zenodo.23992616
+doi: 10.5281/zenodo.23992615
 url: "https://dohose.com/lp-hose-spec-table/"
 repository-code: "https://github.com/henanyibo/hydraulic-hose-spec"
 abstract: "Factory-measured hydraulic rubber hose specification data, 181 rows by 20 columns, transcribed from the 2025 Yibo hydraulic hose catalogue."
