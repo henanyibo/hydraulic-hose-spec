@@ -41,7 +41,7 @@ calculated from wire counts.
 
 Full specification table and download: <https://dohose.com/lp-hose-spec-table/>
 Interactive version with a size lookup: <https://dohose.cn/hose-spec-table/>
-Permanent DOI (Zenodo, version v1): <https://doi.org/10.5281/zenodo.23992616>
+Permanent DOI (Zenodo, all versions, always resolves to the latest): <https://doi.org/10.5281/zenodo.23992615>
 
 Free to cite with attribution to Henan Yibo Technology Co., Ltd.
 
@@ -52,7 +52,7 @@ link to https://dohose.com/lp-hose-spec-table/ so readers can check the whole da
 ```
 Henan Yibo Technology Co., Ltd. (2026). Hydraulic Hose Specification Dataset: EN 853, EN 856,
 EN 857, EN 854 and SAE J517 100R (181 rows). Zenodo.
-https://doi.org/10.5281/zenodo.23992616
+https://doi.org/10.5281/zenodo.23992615
 ```
 
 ### Embed a citation card
@@ -64,7 +64,7 @@ back to the dataset page and the permanent DOI.
 <aside style="border-left:3px solid #1d4ed8;padding:12px 16px;font:14px/1.6 sans-serif">
   Data: <a href="https://dohose.com/lp-hose-spec-table/">Henan Yibo Technology Co., Ltd.
   — Hydraulic Hose Specification Dataset</a> (181 rows, CC-BY 4.0) ·
-  <a href="https://doi.org/10.5281/zenodo.23992616">DOI 10.5281/zenodo.23992616</a>
+    <a href="https://doi.org/10.5281/zenodo.23992615">DOI 10.5281/zenodo.23992615</a>
 </aside>
 ~~~
 
@@ -74,4 +74,5 @@ describes the standard build, not the only build. Questions or corrections:
 
 Manufacturer and factory information: https://dohose.com/lp-hydraulic-hose-manufacturer/
 Supplier shortlist and vetting checklist: https://dohose.com/lp-top-hydraulic-hose-manufacturers-2026/
+Related dataset: impulse and proof-pressure test records from our in-house lab (ISO 6803), CC-BY 4.0. DOI: <https://doi.org/10.5281/zenodo.25039596> · Lab page: <https://dohose.com/lp-hose-testing-lab/>
 Marine hose for shipbuilding: https://dohose.com/lp-app-marine-vessel-hose/
